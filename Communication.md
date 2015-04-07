@@ -1,10 +1,8 @@
-# Communication
-
-## Language
+# Language
 
 All public communication must be in English. If you have any troubles writing documentation, just ask someone to review your text.
 
-## Getting some help
+# Getting some help
 
 If you experience issues with any of the elements of the projects :
 
@@ -12,7 +10,7 @@ If you experience issues with any of the elements of the projects :
  * If it did not help, ask some help on Slack if you're part of the developer's team
  * Finally, if the problem is a reproducible issue and can be fixed by some modifications of the code, post an issue on the appropriate repository. Pull requests are welcome.
 
-## Writing documentation
+# Writing documentation
 
 You can write documentation at three places :
 
