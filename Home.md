@@ -4,4 +4,4 @@ Here will be exposed general indications about the project.
 
 ## Summary
 
- * [Communication](../Communication)
+ * [Communication](Communication)
