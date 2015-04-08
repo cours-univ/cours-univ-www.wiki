@@ -6,6 +6,7 @@ Issues that are labelled `idea` are proposals that needs more discussion on why 
 ## Backlog
 
 Any issues without `idea`, `in-progress` or `ready` labels are in the backlog, and are functionnalities or issues that will be fixed. They are waiting for a assignee or for more discussions about how to accomplish the task.
+See also the [Milestones](#milestones) section.
 
 ## Ready
 
@@ -22,3 +23,7 @@ A `ready` labelled issue is an issue that an assignee will work soon on it, soon
 ## Done
 
 Closed issues are functionnalities/bug fixe that have been merged into the `develop` branch.
+
+# Milestones
+
+
